@@ -1,0 +1,179 @@
+<html>
+  <head>
+    <title>QL Cavern Map</title>
+    <style>
+      table,
+      td {
+        border: 0;
+        padding: 10;
+      }
+      .cavern {
+        border: 2px solid black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div><a href="index.html">Map</a> | Schematic</div>
+    <h1>QL Cavern Map</h1>
+    <div class="table_wrapper">
+      <table>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td class="cavern">00</td>
+          <td class="cavern">01</td>
+          <td class="cavern">02</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td class="cavern">03</td>
+          <td class="cavern">04</td>
+          <td class="cavern">05</td>
+          <td class="cavern">06</td>
+          <td class="cavern">07</td>
+          <td class="cavern">08</td>
+          <td class="cavern">09</td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td class="cavern">10</td>
+          <td class="cavern">11</td>
+          <td class="cavern">12</td>
+          <td class="cavern">13</td>
+          <td class="cavern">14</td>
+          <td class="cavern">15</td>
+          <td class="cavern">16</td>
+          <td class="cavern">17</td>
+          <td class="cavern">18</td>
+          <td class="cavern">19</td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="cavern">20</td>
+          <td class="cavern">21</td>
+          <td class="cavern">22</td>
+          <td class="cavern">23</td>
+          <td></td>
+          <td></td>
+          <td class="cavern">24</td>
+          <td class="cavern">25</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td class="cavern">26</td>
+          <td class="cavern">27</td>
+          <td class="cavern">28</td>
+          <td class="cavern">29</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td class="cavern">30</td>
+          <td class="cavern">31</td>
+          <td class="cavern">32</td>
+          <td class="cavern">33</td>
+          <td class="cavern">34</td>
+          <td class="cavern">35</td>
+          <td class="cavern">36</td>
+          <td class="cavern">37</td>
+          <td class="cavern">38</td>
+          <td class="cavern">39</td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td class="cavern">40</td>
+          <td class="cavern">41</td>
+          <td class="cavern">42</td>
+          <td class="cavern">43</td>
+          <td></td>
+          <td class="cavern">44</td>
+          <td class="cavern">45</td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td class="cavern">46</td>
+          <td class="cavern">47</td>
+          <td></td>
+          <td class="cavern">48</td>
+          <td class="cavern">49</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+      </table>
+    </div>
+
+    <h3>Cavern connections</h3>
+
+    <ul>
+      <li>You can go from 46 to 40 (up), but not reverse.</li>
+      <li>You can go from 41 to 47 (down) but not reverse.</li>
+      <li>
+        Going from 48 right goes to 49, but going from 49 up goes back to 48!
+        (You can't exit left on 49.)
+      </li>
+      <li>
+        Going through the green object on the right of cavern 39 turns BJ into a
+        swimmer. Cavern 45 is down from 39, then 44 is to the left. 43 is to the
+        left of 44 (even though there is a gap in the map).
+      </li>
+    </ul>
+
+    <h3>Teleports</h3>
+
+    <ul>
+      <li>
+        Cavern 0 <-> cavern 5 (the filled teleport in cavern 0 can't be entered)
+      </li>
+      <li>Cavern 2 -> cavern 2 (bottom right quadrant)</li>
+      <li>Cavern 6 -> cavern 9 -> cavern 8 -> cavern 6</li>
+      <li>Cavern 19 -> cavern 4 (centre)</li>
+      <li>Cavern 28 -> cavern 28 (bottom, under stairs)</li>
+      <li>Cavern 42 -> cavern 42 (centre, enclosed area)</li>
+      <li>Cavern 43 -> cavern 43 (platform above teleport)</li>
+      <li>Cavern 46 (both) -> cavern 46 (platform above left teleport)</li>
+      <li>Cavern 48 -> cavern 48 (centre)</li>
+      <li>Cavern 49 -> cavern 4 (centre)</li>
+    </ul>
+
+    <p>Written by Tom White, 2026</p>
+  </body>
+</html>
